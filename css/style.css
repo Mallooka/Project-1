@@ -1,0 +1,2749 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+head title{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    position: relative;
+}
+
+.header{
+    z-index: 1000;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(3, 83, 175, 0.8);
+    position: relative;
+    position: fixed;
+    top: 0;
+    padding: 0 25px;
+}
+
+.header i{
+    float: left;
+    margin-top: 7px;
+    font-size: 35px;
+    color: white;
+}
+
+.header .parent i{
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.header input{
+    position: absolute;
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.4);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    height: 35px;
+    border-radius: 20px;
+    margin-top: 8px;
+    margin-left: 40px;
+    border: 1px solid black;
+    float: left;
+    padding: 0 40px;
+}
+
+.header .span1{
+    font-size: 48px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    opacity: 0.7;
+    float: left;
+    margin-left: 350px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.header .span2{
+    font-size: 35px;
+}
+
+.header .span3{
+    font-size: 15px;
+    color: black;
+}
+
+.header ul{
+    list-style: none;
+    float: right;
+    margin-right: 20px;
+    margin-top: 15px;
+}
+
+.header ul li{
+    display: inline;
+    margin-right: 40px;
+    text-transform: capitalize;
+}
+
+.header ul .aa{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.header ul a{
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.header ul .contact{
+    position: relative;
+}
+
+.drop-list{
+    position: absolute;
+    right: 0;
+    width: 130px;
+    height: 180px;
+    float: right;
+    margin-left: auto;
+    margin-top: 5px;
+    padding: 25px 10px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 2px solid black;
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+.header ul .contact{
+    position: relative;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.header ul .contact:hover .drop-list{
+    visibility: visible;
+}
+
+.header ul a::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    border-radius: 5px;
+    background-color: black;
+}
+
+.header ul a:hover::after{
+    width: 100%;
+    transition: 0.5s;
+}
+
+.drop-list .pp{
+    margin: 25px 0;
+}
+
+.drop-list .bb{
+    position: relative;
+    color: rgb(3, 83, 175);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.drop-list .bb::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.drop-list .bb:hover::after{
+    width: 100%;
+    transition: 0.5s;
+}
+
+.home{
+    background-image: url(../images/car1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.home .overlay{
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.home-content{
+    width: 70%;
+    text-align: center;
+    /* hero image */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.home-content h2{
+    font-size: 60px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    text-transform: uppercase;
+}
+
+.home-content p{
+    word-spacing: 4px;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    line-height: 25px;
+    margin: 15px 0;
+    color: white;
+}
+
+.home-content span{
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.home-content span:hover{
+    color: rgb(3, 83, 175);
+    font-style: italic;
+    transition: 1s;
+}
+
+.home-content button{
+    width: 150px;
+    height: 65px;
+    border-radius: 15px;
+    font-size: 20px;
+    border: none;
+    opacity: 1;
+}
+
+.home-content button:hover{
+    opacity: 0.8;
+}
+
+.home-content .btn1{
+    background-color: white;
+    color: black;
+}
+
+.home-content .btn2{
+    background-color: rgb(3, 83, 175);
+    color: white;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////// */
+
+.container01{
+    margin: auto;
+    width: 55%;
+}
+
+.container01:hover  .title2{
+    color: rgb(3, 83, 175);
+}
+
+.container01:hover  .t10{
+    color: gray;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.title2{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 80px;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+.t10{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 5px;
+    font-size: 20px;
+    color: rgb(3, 83, 175);
+}
+
+/* .line1{
+    width: 120px;
+    height: 5px;
+    text-align: center;
+    margin: auto;
+    margin-top: 15px;
+    background-color: rgb(3, 83, 175);
+} */
+
+.container1{
+    width: 80%;
+    /* margin-left: 160px; */
+    margin: auto;
+    margin-top: 80px;
+    /* overflow: auto; */
+}
+.container1 .parent1{
+    margin: auto;
+    overflow: auto;
+}
+
+.container1 .div1{
+    position: relative;
+    width: 30%;
+    height: 240px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px 5px;
+    float: left;
+    position: relative;
+}
+
+.container1 .div1 .j{
+    margin-left: 143px;
+    margin-top: 2px;
+    position: absolute;
+    font-size: 50px;
+    color: blue;
+    z-index: 5;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container1 .div1 .m{
+    position: absolute;
+    color: blue;
+    font-size: 50px;
+    margin-left: 155px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container1 .div1 h2{
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+    margin-top: 67px;
+    z-index: 1;
+}
+
+.container1 .div1:hover  h2{
+    color: white;
+}
+
+.container1 .div1 span{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container1 .div1 p{
+    margin: 25px 0;
+    word-spacing: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    color: darkgray;
+    z-index: 1;
+}
+
+.container1 .div1:hover p{
+    color: black;
+}
+
+.container1 .div1 a{
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.container1 .div1::after{
+    content: "";
+    position: absolute;
+    z-index: -100;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(3, 100, 175);
+    opacity: 0;
+}
+
+.container1 .div1:hover::after{
+    width: 100%;
+    height: 100%;
+    z-index: -100;
+    opacity: 0.3;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.container1 .div2{
+    position: relative;
+    width: 30%;
+    height: 240px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 10px;
+    margin: 0px 5%;
+    float: left;
+}
+
+.container1 .div2 i{
+    font-size: 35px;
+    color: blue;
+}
+
+.container1 .div2 h2{
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+    margin-top: 20px;
+}
+
+.container1 .div2:hover h2{
+    color: white;
+}
+
+.container1 .div2 p{
+    margin: 25px 0;
+    word-spacing: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    color: darkgrey;
+}
+
+.container1 .div2:hover p{
+    color: black;
+}
+
+.container1 .div2 a{
+    color: blue;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.container1 .div2::after{
+    content: "";
+    position: absolute;
+    z-index: -100;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(3, 100, 175);
+    opacity: 0;
+}
+
+.container1 .div2:hover::after{
+    width: 100%;
+    height: 100%;
+    z-index: -100;
+    border-radius: 10px;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+
+.container1 .div3{
+    position: relative;
+    width: 30%;
+    height: 240px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 10px;
+    float: left;
+}
+
+.container1 .div3 i{
+    font-size: 35px;
+    color: blue;
+}
+
+.container1 .div3 h2{
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+    margin-top: 20px;
+}
+
+.container1 .div3:hover h2{
+    color: white;
+}
+
+.container1 .div3 p{
+    margin: 25px 0;
+    word-spacing: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    color: darkgray;
+}
+
+.container1 .div3:hover p{
+    color: black;
+}
+
+.container1 .div3 span{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.container1 .div3 a{
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.container1 .div3::after{
+    content: "";
+    position: absolute;
+    z-index: -100;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(3, 100, 175);
+    opacity: 0;
+}
+
+.container1 .div3:hover::after{
+    width: 100%;
+    height: 100%;
+    z-index: -100;
+    border-radius: 10px;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////// */
+.background1{
+    width: 100%;
+    height: 100vh;
+    background-color: darkgray;
+    /* background-image: url(../images/road8.jpg); */
+    /* background-repeat: no-repeat; */
+    /* background-size: cover; */
+    /* background-attachment: fixed; */
+    margin-top: 260px;
+    padding-top: 40px;
+}
+
+.background1 .title3{
+    text-align: center;
+    font-size: 60px;
+    color: white;
+}
+
+.background1 .line2{
+    width:150px;
+    height: 5px;
+    background-color: darkblue;
+    margin: auto;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.container2{
+    width: 75%;
+    /* margin-left: 190px; */
+    margin: auto;
+    margin-top: 60px;
+    overflow: auto;
+}
+
+ .container2 .C2-img-div{
+    position: relative;
+    width: 30%;
+    height: 225px;
+    float: left;
+    text-align: center;
+}
+
+.container2 .C2-img-div img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: 1px dashed black;
+}
+
+.container2 .center-img{
+    margin: 0px 5%
+}
+
+.container2 .C2-img-div h3{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin-top: 20px;
+    font-size: 35px;
+    text-transform: uppercase;
+    color: white;
+    visibility: hidden;
+}
+
+.container2 .C2-img-div:hover h3{
+    visibility: visible;
+}
+
+.container2 .C2-img-div .img-lay{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    border-radius: 5px;
+    z-index: 100;
+    visibility: hidden;
+}
+
+.container2 .C2-img-div:hover  .img-lay{
+    visibility: visible;
+    transition: 5s;
+}
+
+.C2-img-div .img-lay p{
+    color: white;
+    font-size: 20px;
+    text-transform: capitalize;
+    margin-top: 85px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.C2-img-div .img-lay i{
+    background-color: white;
+    color: rgb(3, 100, 175);
+    font-size: 25px;
+    width: 45px;
+    height: 30px;
+    line-height: 30px;
+    margin-top: 35px;
+    border-radius: 5px;
+}
+
+.C2-img-div .img-lay i:hover{
+    opacity: 0.7;
+}
+
+.background1 .container2 .img-lay a{
+    display: block;
+    font-size: 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: black;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.container2 .C2-img-div::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    visibility: hidden;
+    z-index: 90;
+}
+
+.container2 .C2-img-div:hover::after{
+    transition: 1s;
+    height: 100%;
+    z-index: 90;
+    visibility: visible;
+}
+
+.container3{
+    width: 75%;
+    /* margin-left: 190px; */
+    margin: auto;
+    margin-top: 40px;
+    overflow: auto;
+}
+
+.container3 .C3-img-div{
+    position: relative;
+    width: 30%;
+    height: 225px;
+    float: left;
+    text-align: center;
+}
+
+.container3 .C3-img-div img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: 1px dashed black;
+}
+
+.container3 .center-img{
+    margin: 0px 5%
+}
+
+.container3 .C3-img-div h3{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin-top: 20px;
+    font-size: 35px;
+    text-transform: uppercase;
+    color: white;
+    visibility: hidden;
+}
+
+.container3 .C3-img-div:hover h3{
+    visibility: visible;
+}
+
+.container3 .C3-img-div .img-lay{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+    visibility: hidden;
+}
+
+.container3 .C3-img-div:hover  .img-lay{
+    visibility: visible;
+}
+
+.C3-img-div .img-lay p{
+    color: white;
+    font-size: 20px;
+    margin-top: 85px;
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.C3-img-div .img-lay i{
+    background-color: white;
+    color: rgb(3, 100, 175);
+    font-size: 25px;
+    width: 45px;
+    height: 30px;
+    line-height: 30px;
+    margin-top: 35px;
+    border-radius: 5px;
+}
+
+.C3-img-div .img-lay i:hover{
+    opacity: 0.7;
+}
+
+.background1 .container3 .img-lay a{
+    display: block;
+    font-size: 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: black;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.container3 .C3-img-div::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    visibility: hidden;
+    z-index: 90;
+}
+
+.container3 .C3-img-div:hover::after{
+    transition: 1s;
+    height: 100%;
+    z-index: 90;
+    visibility: visible;
+}
+
+.title4{
+    margin-top: 70px;
+    text-align: center;
+    font-size: 60px;
+    color: black;
+    text-transform: capitalize;
+}
+
+.line3{
+    width:150px;
+    height: 5px;
+    background-color: rgb(3, 100, 175);
+    margin: auto;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.container4{
+    width: 90%;
+    margin-left: 150px;
+    margin-top: 80px;
+    overflow: auto;
+}
+
+.container4 .offers{
+    width: 25%;
+    height: 235px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    float: left;
+    padding: 20px 5px;
+    overflow: auto;
+    position: relative;
+}
+
+.container4 .center-offer{
+    margin: 0px 7%;
+}
+
+.container4 .offers .icons{
+    width: 20%;
+    height: 100%;
+    float: left;
+}
+
+.container4 .offers i{
+    font-size: 40px;
+    color: darkblue;
+}
+
+.container4 .offers .content{
+    width: 80%;
+    height: 100%;
+    float: left;
+}
+
+.container4 .offers h2{
+    font-weight: bold;
+    font-size: 27px;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container4 .offers:hover h2{
+    color: darkblue;
+}
+
+.container4 .offers p{
+    margin-top: 20px;
+    color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+}
+
+.container4 .offers:hover p{
+    color: black;
+}
+
+.container4 .offers p span{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.container4 .offers:hover span{
+    color: gray;
+}
+
+.container4 .offers::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-radius: 10px;
+    background-color: rgba(3, 100, 175, 0.2);
+    visibility: hidden;
+    z-index: -100;
+}
+
+.container4 .offers:hover::after{
+    width: 100%;
+    height: 100%;
+    visibility: visible;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.container5{
+    width: 60%;
+    margin-left: 380px;
+    margin-top: 40px;
+    overflow: auto;
+}
+
+.container5 .offers{
+    width: 38%;
+    height: 235px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    float: left;
+    padding: 20px 5px;
+    overflow: auto;
+    position: relative;
+}
+
+.container5 .center-offer{
+    margin: 0px 7%;
+}
+
+.container5 .offers .icons{
+    width: 20%;
+    height: 100%;
+    float: left;
+}
+
+.container5 .offers i{
+    font-size: 40px;
+    color: darkblue; 
+}
+
+.cont .offers .content{
+    width: 80%;
+    height: 100%;
+    float: left;
+}
+
+.container5 .offers h2{
+    font-weight: bold;
+    font-size: 27px;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container5 .offers:hover h2{
+    color: darkblue;
+}
+
+.container5 .offers p{
+    margin-top: 20px;
+    color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+}
+
+.container5 .offers:hover p{
+    color: black;
+}
+
+.container5 .offers p span{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.container5 .offers:hover span{
+    color: gray;
+}
+
+.container5 .offers::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-radius: 10px;
+    background-color: rgba(3, 100, 175, 0.2);
+    visibility: hidden;
+    z-index: -100;
+}
+
+.container5 .offers:hover::after{
+    width: 100%;
+    height: 100%;
+    visibility: visible;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.container6{
+    width: 85%;
+    margin-left: 7.5%;
+    overflow: auto;
+}
+
+.container6 .content{
+    width: 50%;
+    margin-top: 200px;
+    float: left;
+}
+
+.container6 .content h2{
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: capitalize;
+}
+
+.container6 .content h2 .span1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(3, 100, 175);
+}
+
+.container6 .content h2 .small{
+    font-size: 20px;
+}
+
+.container6 .line{
+    width: 120px;
+    height: 3px;
+    background-color: darkblue;
+    margin-top: 7px;
+}
+
+.container6 .xx{
+    margin-top: 30px;
+    color: gray;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    width: 300px;
+    font-size: 18px;
+}
+
+.container6 .icons{
+    margin-top: 50px;
+}
+
+.container6 .icons i{
+    color: darkblue;
+    font-size: 25px;
+}
+
+.container6 .icons span{
+    text-transform: uppercase;
+}
+
+.container6 .icons .reason4:hover span{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.container6 .icons .i001{
+    background-color: darkblue;
+    color: white;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    padding-left: 2.5px;
+    border-radius: 15px;
+}
+
+.container6 .icons .a001{
+    text-decoration: none;
+    font-weight: bold;
+    color: gray;
+    padding-bottom: 20px;
+}
+
+.container6 .icons p{
+   display: inline;
+   margin-left: 10px;
+   font-size: 17px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.container6 .image{
+    width: 28%;
+    height: 550px;
+    margin-top: 150px;
+    margin-right: 40px;
+    float: right;
+    text-align: center;
+}
+
+.container6 .image img{
+    width: 100%;
+    height: 90%;
+}
+
+.container6 .image .points{
+    margin-left: 150px;
+}
+
+.container6 .image .points .point{
+    float: left;
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    background-color: rgb(175, 175, 175);
+    margin-top: 10px;
+}
+
+.container6 .image .points .center-point{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.container6 .image .points .first-point{
+    background-color: darkblue;
+}
+
+.container6 .image .points .point:hover{
+    background-color: darkblue;
+}
+
+.container7{
+    width: 100%;
+    height: 400px;
+    margin-top: 350px;
+    background-image: url(../images/road8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container7 .parent{
+    width: 75%;
+    margin-left: 260px;
+    padding-top: 170px;
+}
+
+.container7 .parent .div1{
+    text-align: center;
+    float: left;
+}
+
+.container7 .parent .div1 i{
+    font-size: 40px;
+    color: rgb(3, 100, 175);
+}
+
+.container7 .parent .div1 h2{
+    font-size: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+.container7 .parent .div1 p{
+    font-size: 20px;
+    color: black;
+}
+
+.container7 .parent .div2{
+    text-align: center;
+    float: left;
+    margin-left: 210px;
+    margin-right: 210px;
+}
+
+.container7 .parent .div2 i{
+    font-size: 40px;
+    color: rgb(3, 100, 175);
+}
+
+.container7 .parent .div2 h2{
+    font-size: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+.container7 .parent .div2 p{
+    font-size: 20px;
+    color: black;
+}
+
+.container7 .parent .div3{
+    text-align: center;
+    float: left;
+    margin-right: 210px;
+}
+
+.container7 .parent .div3 i{
+    font-size: 40px;
+    color: rgb(3, 100, 175);
+}
+
+.container7 .parent .div3 h2{
+    font-size: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+.container7 .parent .div3 p{
+    font-size: 20px;
+    color: black;
+}
+
+.container7 .parent .div4{
+    text-align: center;
+    float: left;
+}
+
+.container7 .parent .div4 i{
+    font-size: 40px;
+    color: rgb(3, 100, 175);
+}
+
+.container7 .parent .div4 h2{
+    font-size: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+.container7 .parent .div4 p{
+    font-size: 20px;
+    color: black;
+}
+
+.container8{
+    width: 100%;
+    overflow: auto;
+}
+
+.container8 .parent{
+    width: 80%;
+    margin-top: 50px;
+    margin-left: 16.5%;
+}
+
+.container8 .heading{
+    margin: auto;
+    text-align: center;
+    margin-top: 80px;
+    font-size: 40px;
+}
+
+.container8 .main-line{
+    background-color: rgb(3, 83, 175);
+    width: 100px;
+    height: 3px;
+    margin: auto;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.container8 .div1{
+    width: 300px;
+    height: 380px;
+    border-radius: 10px;
+    border: 2px solid darkblue;
+    text-align: center;
+    padding: 25px 20px;
+    position: relative;
+    float: left;
+}
+
+.container8 .div1 .title{
+    font-size: 25px;
+    color: black;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container8 .div1 .price{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 2px solid darkblue;
+    margin-left: 80px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.container8 .div1 .price span{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.container8 .div1 .price h2{
+    margin-top: 5px;
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+.container8 .content .property{
+    margin-top: 12.5px;
+    margin-bottom: 12.5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.container8 .content .property:hover{
+    color: darkblue;
+}
+
+.container8 .line{
+    background-color: darkblue;
+    margin: auto;
+    width: 0;
+    left: 0;
+    bottom: 0;
+    height: 1.7px;
+    visibility: hidden;
+}
+
+.container8 .div1:hover .line{
+    width: 180px;
+    visibility: visible;
+    transition: 0.7s;
+}
+
+.container8 .div2:hover .line{
+    width: 180px;
+    visibility: visible;
+    transition: 0.7s;
+}
+
+.container8 .div3:hover .line{
+    width: 180px;
+    visibility: visible;
+    transition: 0.7s;
+}
+
+.container8 .div1 .content button{
+    margin-top: 20px;
+    width: 170px;
+    height: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.container8 .div1:hover .content button{
+    transition: 0.5s;
+    color: white;
+    background-color: rgb(3, 100, 175);
+}
+
+.container8 .div1:hover .title{
+    color: darkblue;
+}
+
+.container8 .div1::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container8 .div1:hover::after{
+    width: 100%;
+    height: 48%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container8 .div1::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(169, 169, 169, 0.2);
+    visibility: hidden;
+}
+
+.container8 .div1:hover::before{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container8 .div2{
+    width: 300;
+    height: 380px;
+    border-radius: 10px;
+    border: 2px solid darkblue;
+    text-align: center;
+    padding: 25px 20px;
+    position: relative;
+    float: left;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.container8 .div2 .title{
+    font-size: 25px;
+    color: black;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container8 .div2 .price{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 2px solid darkblue;
+    margin-left: 80px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.container8 .div2 .price span{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.container8 .div2 .price h2{
+    margin-top: 5px;
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+.container8 .div2 .content button{
+    margin-top: 20px;
+    width: 170px;
+    height: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.container8 .div2:hover .content button{
+    transition: 0.5s;
+    color: white;
+    background-color: rgb(3, 100, 175);
+}
+
+.container8 .div2:hover .title{
+    color: darkblue;
+}
+
+.container8 .div2::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container8 .div2:hover::after{
+    width: 100%;
+    height: 48%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container8 .div2::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(169, 169, 169, 0.2);
+    visibility: hidden;
+}
+
+.container8 .div2:hover::before{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container8 .div3{
+    width: 300px;
+    height: 380px;
+    border-radius: 10px;
+    border: 2px solid darkblue;
+    text-align: center;
+    padding: 25px 20px;
+    position: relative;
+    float: left;
+}
+
+.container8 .div3 .title{
+    font-size: 25px;
+    color: black;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container8 .div3 .price{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 2px solid darkblue;
+    margin-left: 80px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.container8 .div3 .price span{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.container8 .div3 .price h2{
+    margin-top: 5px;
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+.container8 .div3 .content button{
+    margin-top: 20px;
+    width: 170px;
+    height: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.container8 .div3:hover .content button{
+    transition: 0.5s;
+    color: white;
+    background-color: rgb(3, 100, 175);
+}
+
+.container8 .div3:hover .title{
+    color: darkblue;
+}
+
+.container8 .div3::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container8 .div3::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(169, 169, 169, 0.2);
+    visibility: hidden;
+}
+
+.container8 .div3:hover::before{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container8 .div3:hover::after{
+    width: 100%;
+    height: 48%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container9{
+    margin-top: 150px;
+    padding-top: 150px;
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/car13.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    overflow: auto;
+}
+
+.container9 .parent{
+    width: 70%;
+    margin: auto;
+}
+
+.container9 .div1{
+    float: left;
+    width: 45%;
+    overflow: auto;
+}
+
+.container9 .div1 .image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    float: left;
+}
+
+.container9 .div1 .image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+
+.container9 .div1 .content{
+    margin-top: 30px;
+    margin-left: 120px;
+}
+
+.container9 .div1 .content h2{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-transform: capitalize;
+}
+
+.container9 .div1 .content p{
+    margin-top: 8px;
+    color: blue;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container9 .div1 .mm{
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.container9 .div2{
+    float: left;
+    width: 45%;
+    overflow: auto;
+    margin-left: 10%;
+}
+
+.container9 .div2 .image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    float: left;
+}
+
+.container9 .div2 .image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+
+.container9 .div2 .content{
+    margin-top: 30px;
+    margin-left: 120px;
+}
+
+.container9 .div2 .content h2{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-transform: capitalize;
+}
+
+.container9 .div2 .content p{
+    margin-top: 8px;
+    color: blue;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container9 .div2 .mm{
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.container10{
+    margin-top: 100px;
+    overflow: auto;
+}
+
+.container10 .heading{
+    font-size: 50px;
+    text-align: center;
+    margin: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+}
+
+.container10 .line{
+    text-align: center;
+    margin: auto;
+    margin-top: 5px;
+    width: 100px;
+    height: 5px;
+    background-color: rgb(3, 83, 175);
+}
+
+.container10 .parent{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.container10 .div1{
+    width: 28%;
+    height: 320px;
+    background-color: rgb(229, 229, 229);
+    padding: 20px 0px;
+    border-radius: 10px;
+    position: relative;
+    float: left;
+}
+
+.container10 .div1 .image{
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    z-index: 98;
+    position: relative;
+    border-radius: 15px;
+}
+
+.container10 .div1 .image img{
+    width: 100%;
+    height: 100%;
+    z-index: 98;
+    border-radius: 15px;
+}
+
+.container10 .div1 .image .overlay{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 98;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div1 .image .icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 99;
+}
+
+.container10 .div1 .image .icons i{
+    display: block;
+    background-color: rgb(3, 100, 175);
+    color:  white;
+    text-align: center;
+    margin-left: auto;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 25px;
+    visibility: hidden;
+}
+
+.container10 .div1:hover .icons i{
+    visibility: visible;
+}
+
+.container10 .div1:hover .overlay{
+    visibility: visible;
+}
+
+.container10 .div1 .image .icons i:hover{
+    opacity: 0.8;
+}
+
+.container10 .div1::after{
+    content: "";
+    position: absolute;
+    height: 0;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 97;
+    border-radius: 10px;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div1:hover::after{
+    height: 100%;
+    width: 100%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: 97;
+}
+
+.container10 .div1 .content h2{
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: darkblue;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container10 .div1:hover .content h2{
+    color: black;
+}
+
+.container10 .div1 .content p{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.container10 .div1:hover .content p{
+    color: darkblue;
+}
+
+.container10 .div2{
+    width: 28%;
+    height: 320px;
+    background-color: rgb(229, 229, 229);
+    padding: 20px 0px;
+    border-radius: 10px;
+    position: relative;
+    float: left;
+    margin: 0px 7.5%;
+}
+
+.container10 .div2 .image{
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    position: relative;
+    z-index: 98;
+}
+
+.container10 .div2 .image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    z-index: 98;
+}
+
+.container10 .div2 .image .overlay{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 98;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div2 .image .icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 99;
+}
+
+.container10 .div2 .image .icons i{
+    display: block;
+    background-color: darkgray;
+    color: white;
+    text-align: center;
+    margin-left: auto;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 25px;
+    visibility: hidden;
+}
+
+.container10 .div2:hover .icons i{
+    visibility: visible;
+}
+
+.container10 .div2:hover .overlay{
+    visibility: visible;
+}
+
+.container10 .div2 .image .icons i:hover{
+    opacity: 0.8;
+}
+
+.container10 .div2::after{
+    content: "";
+    position: absolute;
+    height: 0;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div2:hover::after{
+    height: 100%;
+    width: 100%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: 97;
+}
+
+.container10 .div2 .content h2{
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: darkblue;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container10 .div2:hover .content h2{
+    color: black;
+}
+
+.container10 .div2 .content p{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.container10 .div2:hover .content p{
+    color: darkblue;
+}
+
+.container10 .div3{
+    width: 28%;
+    height: 320px;
+    background-color: rgb(229, 229, 229);
+    padding: 20px 0px;
+    border-radius: 10px;
+    position: relative;
+    float: left;
+}
+
+.container10 .div3 .image{
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    z-index: 98;
+    position: relative;
+}
+
+.container10 .div3 .image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    z-index: 98;
+}
+
+.container10 .div3 .image .overlay{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 98;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div3 .image .icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 99;
+}
+
+.container10 .div3 .image .icons i{
+    display: block;
+    background-color: rgb(3, 100, 175);
+    color: white;
+    text-align: center;
+    margin-left: auto;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 25px;
+    visibility: hidden;
+}
+
+.first-icon{
+    border-top-right-radius: 15px;
+}
+
+.last-icon{
+    border-bottom-left-radius: 15px;
+}
+
+.container10 .div3:hover .icons i{
+    visibility: visible;
+}
+
+.container10 .div3:hover .overlay{
+    visibility: visible;
+}
+
+.container10 .div3 .image .icons i:hover{
+    opacity: 0.8;
+}
+
+.container10 .div3::after{
+    content: "";
+    position: absolute;
+    height: 0;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container10 .div3:hover::after{
+    height: 100%;
+    width: 100%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: 97;
+}
+
+.container10 .div3 .content h2{
+    text-align: center;
+    margin-top: 15px;
+    color: darkblue;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container10 .div3:hover .content h2{
+    color: black;
+    transition: 0.3s;
+}
+
+.container10 .div3 .content p{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.container10 .div3:hover .content p{
+    color: darkblue;
+    transition: 0.4s;
+}
+
+.container11{
+    width: 100%;
+    margin-top: 350px;
+}
+
+.container11 .heading{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container11 .line{
+    width: 100px;
+    height: 5px;
+    margin-top: 5px;
+    background-color: rgb(3, 83, 175);
+    text-align: center;
+    margin: auto;
+}
+
+.container11 .parent1{
+    width: 80%;
+    overflow: auto;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.container11 .div1{
+    float: left;
+    width: 27%;
+    height: 500px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    padding: 15px 0px;
+    position: relative;
+}
+
+.container11 .div1 .image{
+    margin: auto;
+    width: 250px;
+    position: relative;
+}
+
+.container11 .div1 .image img{
+    width: 100%;
+    height: 230px;
+    border: 1px dashed black;
+    border-radius: 10px;
+}
+
+.container11 .div1 .image::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+.container11 .div1:hover .image::after{
+    visibility: visible;
+    transition: 0.5s;
+    height: 100%;
+}
+
+.container11 .parent2{
+    width: 80%;
+    height: 45px;
+    margin-left: 37px;
+    margin-top: 25px;
+    overflow: auto;
+}
+
+.container11 .div1 .icon1{
+    float: left;
+}
+
+.container11 .div1 .next{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div1:hover .next{
+    color: gray;
+}
+
+.container11 .div1 .icon2{
+    margin-left: 20px;
+    float: left;
+}
+
+.container11 .div1 .next2{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div1:hover .next2{
+    color: gray;
+}
+
+.container11 .div1 .icon3{
+    float: left;
+    margin-left: 20px;
+}
+
+.container11 .div1 .next3{
+    float: left;
+    margin-left: 2px;
+    margin-top: 3px;
+    text-transform: capitalize;
+}
+
+.container11 .div1:hover .next3{
+    color: gray;
+}
+
+.container11 .div1 i{
+    font-size: 20px;
+    color: rgb(3, 100, 175);
+    border: none;
+    font-size: 27px;
+}
+
+.container11 .div1 h3{
+    display: inline;
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+
+.container11 .div1 .content{
+    text-align: center;
+}
+
+.container11 .div1 .content h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.container11 .div1:hover .content h2{
+    color: white;
+    transition: 0.3s;
+}
+
+.container11 .div1 .content .jj{
+    margin-top: 25px;
+    color: gray;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container11 .div1:hover .content .jj{
+    color: black;
+    transition: 0.6s;
+}
+
+.container11 .div1 .content .hh{
+    margin-top: 30px;
+    font-size: 18px;
+    text-transform: lowercase;
+}
+
+.container11 .div1 .content a{
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container11 .div1 .content a:hover{
+    text-decoration: underline;
+}
+
+.container11 .div1::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container11 .div1:hover::after{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container11 .div1::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 37.3%;
+    background-color: rgba(169, 169, 169, 0.4);
+    visibility: hidden;
+}
+
+.container11 .div1:hover::before{
+    width: 100%;
+    height: 38%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container11 .div2{
+    float: left;
+    width: 27%;
+    height: 500px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    padding: 15px 0px;
+    margin: 0px 9.5%;
+    position: relative;
+}
+
+.container11 .div2 .image{
+    margin: auto;
+    width: 250px;
+    position: relative;
+}
+
+.container11 .div2 .image img{
+    width: 100%;
+    height: 230px;
+    border: 1px dashed black;
+    border-radius: 10px;
+}
+
+.container11 .div2 .image::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+.container11 .div2:hover .image::after{
+    visibility: visible;
+    transition: 0.5s;
+    height: 100%;
+}
+
+.container11 .div2 .icon1{
+    float: left;
+}
+
+.container11 .div2 .next{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div2:hover .next{
+    color: gray;
+}
+
+.container11 .div2 .icon2{
+    margin-left: 20px;
+    float: left;
+}
+
+.container11 .div2 .next2{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div2:hover .next2{
+    color: gray;
+}
+
+.container11 .div2 .icon3{
+    float: left;
+    margin-left: 20px;
+}
+
+.container11 .div2 .next3{
+    float: left;
+    margin-left: 2px;
+    margin-top: 3px;
+    text-transform: capitalize;
+}
+
+.container11 .div2:hover .next3{
+    color: gray;
+}
+
+.container11 .div2 i{
+    font-size: 20px;
+    color: rgb(3, 100, 175);
+    border: none;
+    font-size: 27px;
+}
+
+.container11 .div2 h3{
+    display: inline;
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+
+.container11 .div2 .content{
+    text-align: center;
+}
+
+.container11 .div2 .content h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.container11 .div2:hover .content h2{
+    color: white;
+    transition: 0.3s;
+}
+
+.container11 .div2 .content .jj{
+    margin-top: 25px;
+    color: gray;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container11 .div2:hover .content .jj{
+    color: black;
+    transition: 0.6s;
+}
+
+.container11 .div2 .content .hh{
+    margin-top: 30px;
+    font-size: 18px;
+    text-transform: lowercase;
+}
+
+.container11 .div2 .content a{
+    text-decoration: none;
+    color: darkblue;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container11 .div2 .content a:hover{
+    text-decoration: underline;
+}
+
+.container11 .div2::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container11 .div2:hover::after{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container11 .div2::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 37.3%;
+    background-color: rgba(169, 169, 169, 0.4);
+    visibility: hidden;
+}
+
+.container11 .div2:hover::before{
+    width: 100%;
+    height: 38%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container11 .div3{
+    float: left;
+    width: 27%;
+    height: 500px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    padding: 15px 0px;
+    position: relative;
+}
+
+.container11 .div3 .image{
+    margin: auto;
+    width: 250px;
+    position: relative;
+}
+
+.container11 .div3 .image img{
+    width: 100%;
+    height: 230px;
+    border: 1px dashed black;
+    border-radius: 10px;
+}
+
+.container11 .div3 .image::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+.container11 .div3:hover .image::after{
+    visibility: visible;
+    transition: 0.5s;
+    height: 100%;
+}
+
+.container11 .div3 .icon1{
+    float: left;
+}
+
+.container11 .div3 .next{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div3:hover .next{
+    color: gray;
+}
+
+.container11 .div3 .icon2{
+    margin-left: 20px;
+    float: left;
+}
+
+.container11 .div3 .next2{
+    float: left;
+    margin-left: 3px;
+    margin-top: 2px;
+    text-transform: capitalize;
+}
+
+.container11 .div3:hover .next2{
+    color: gray;
+}
+
+.container11 .div3 .icon3{
+    float: left;
+    margin-left: 20px;
+}
+
+.container11 .div3 .next3{
+    float: left;
+    margin-left: 2px;
+    margin-top: 3px;
+    text-transform: capitalize;
+}
+
+.container11 .div3:hover .next3{
+    color: gray;
+}
+
+.container11 .div3 i{
+    font-size: 20px;
+    color: rgb(3, 100, 175);
+    border: none;
+    font-size: 27px;
+}
+
+.container11 .div3 h3{
+    display: inline;
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+
+.container11 .div3 .content{
+    text-align: center;
+}
+
+.container11 .div3 .content h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.container11 .div3:hover .content h2{
+    color: white;
+    transition: 0.3s;
+}
+
+.container11 .div3 .content .jj{
+    margin-top: 25px;
+    color: gray;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container11 .div3:hover .content .jj{
+    color: black;
+    transition: 0.6s;
+}
+
+.container11 .div3 .content .hh{
+    margin-top: 30px;
+    font-size: 18px;
+    text-transform: lowercase;
+}
+
+.container11 .div3 .content a{
+    text-decoration: none;
+    color: darkblue;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container11 .div3 .content a:hover{
+    text-decoration: underline;
+}
+
+.container11 .div3::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(3, 100, 175, 0.3);
+    visibility: hidden;
+}
+
+.container11 .div3:hover::after{
+    width: 100%;
+    height: 52%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container11 .div3::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 37.3%;
+    background-color: rgba(169, 169, 169, 0.4);
+    visibility: hidden;
+}
+
+.container11 .div3:hover::before{
+    width: 100%;
+    height: 38%;
+    visibility: visible;
+    transition: 0.5s;
+    z-index: -100;
+}
+
+.container12{
+    margin-top: 100px;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    padding-top: 20px;
+    background-color: rgb(92, 163, 217);;
+}
+
+.container12 .designed{
+    float: left;
+    margin-left: 100px;
+    margin-top: 30px;
+    font-size: 45px;
+    text-transform: capitalize;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.container12 .image{
+    float: left;
+    margin-left: 183px;
+}
+
+.container12 .malek{
+    float: left;
+    margin-left: 100px;
+    margin-top: 50px;
+    font-size: 45px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.container12:hover .malek{
+    color: darkblue;
+}
+
+.container12 img{
+    width: 240px;
+    height: 180px;
+    margin: auto;
+    margin-top: 15px;
+    border-radius: 10px;
+    display: block;
+}
+
+.container12 .icons{
+    margin: auto;
+    margin-top: 205px;
+    width: 400px;
+}
+
+.container12 .icons i{
+    font-size: 30px;
+    margin-left: 5px;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    line-height: 50px;
+    background-color: rgb(3, 100, 175);;
+    color: white;
+}
+
+.container12 .icons i:hover{
+    background-color: darkblue;
+    transition: 0.7s;
+}
+
+.container12 p{
+    text-align: center;
+    margin: auto;
+    margin-top: 10px;
+    font-size: 10px;
+}
